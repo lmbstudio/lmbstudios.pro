@@ -26,7 +26,7 @@ function App() {
   };
 
   return (
-    <Router>
+    <Router basename={import.meta.env.BASE_URL}>
       {isLoading && <LoadingScreen onLoadingComplete={handleLoadingComplete} />}
       <div className="min-h-screen bg-black">
         <ScrollProgress />

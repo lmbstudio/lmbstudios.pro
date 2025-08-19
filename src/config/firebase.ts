@@ -3,12 +3,12 @@ import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
-  authDomain: "lmb-studio.firebaseapp.com",
-  projectId: "lmb-studio",
-  storageBucket: "lmb-studio.appspot.com",
-  messagingSenderId: "123456789012",
-  appId: "1:123456789012:web:abcdefghijklmnop"
+  apiKey: process.env.VITE_FIREBASE_API_KEY || "AIzaSyBXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  authDomain: process.env.VITE_FIREBASE_AUTH_DOMAIN || "lmb-studio.firebaseapp.com",
+  projectId: process.env.VITE_FIREBASE_PROJECT_ID || "lmb-studio",
+  storageBucket: process.env.VITE_FIREBASE_STORAGE_BUCKET || "lmb-studio.appspot.com",
+  messagingSenderId: process.env.VITE_FIREBASE_MESSAGING_SENDER_ID || "123456789012",
+  appId: process.env.VITE_FIREBASE_APP_ID || "1:123456789012:web:abcdefghijklmnop"
 };
 
 // Initialize Firebase
